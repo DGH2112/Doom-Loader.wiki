@@ -2,7 +2,7 @@
 
 Doom Loader is a simple Delphi VCL application that allows you to configure multiple Doom engines and launch one of these with various IWADs, PWADs and extra options.
 
-![](https://github.com/DGH2112/Doom-Loader/blob/Release/1.1/Images/DoomLoader.png)
+![](https://github.com/DGH2112/Doom-Loader/blob/Development/Images/DoomLoader.png)
 
 # Game Engines
 
@@ -28,7 +28,7 @@ The extra options are remembered for either each Game Engine, IWAD or PWAD depen
 
 The options dialogue provides some flexibility as follows:
 
-![](https://github.com/DGH2112/Doom-Loader/blob/Release/1.1/Images/Options.png)
+![](https://github.com/DGH2112/Doom-Loader/blob/Development/Images/Options.png)
 
 ## Options
 
@@ -55,4 +55,4 @@ The application has VCL styles enabled and various styles embedded within the ap
 
 This dialogue just provides information about the version of Doom Loader and information about its GP3 license.
 
-![](https://github.com/DGH2112/Doom-Loader/blob/Release/1.1/Images/About.png)
+![](https://github.com/DGH2112/Doom-Loader/blob/Development/Images/About.png)
